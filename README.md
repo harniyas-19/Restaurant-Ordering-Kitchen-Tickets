@@ -26,10 +26,10 @@ Console Interface Requirements:
 3. Encapsulation must be followed for all attributes.**
 
  Output:
-<img width="344" height="272" alt="image" src="https://github.com/user-attachments/assets/c77dd96c-4c6e-4000-929c-166f01f3c79c" />
-<img width="211" height="223" alt="image" src="https://github.com/user-attachments/assets/b6e46723-d0f8-42e8-8beb-66acfbb30725" />
-<img width="358" height="477" alt="image" src="https://github.com/user-attachments/assets/cbf27170-7f8c-4e9d-a9f6-ff621d9ae708" />
-<img width="198" height="135" alt="image" src="https://github.com/user-attachments/assets/23136570-f15f-4737-82c7-2d97942db3b6" />
+1.<img width="344" height="272" alt="image" src="https://github.com/user-attachments/assets/c77dd96c-4c6e-4000-929c-166f01f3c79c" />
+2.<img width="211" height="223" alt="image" src="https://github.com/user-attachments/assets/b6e46723-d0f8-42e8-8beb-66acfbb30725" />
+3.<img width="358" height="477" alt="image" src="https://github.com/user-attachments/assets/cbf27170-7f8c-4e9d-a9f6-ff621d9ae708" />
+4.<img width="198" height="135" alt="image" src="https://github.com/user-attachments/assets/23136570-f15f-4737-82c7-2d97942db3b6" />
 
 
 
