@@ -25,6 +25,10 @@ Console Interface Requirements:
 2. Input validations must be performed for all user entries.
 3. Encapsulation must be followed for all attributes.**
 
+UML Diagram:
+<img width="540" height="424" alt="image" src="https://github.com/user-attachments/assets/1f9e7308-8e81-43bd-bb0c-de9be1948f24" />
+
+
  Output:
 1.<img width="344" height="272" alt="image" src="https://github.com/user-attachments/assets/c77dd96c-4c6e-4000-929c-166f01f3c79c" />
 2.<img width="211" height="223" alt="image" src="https://github.com/user-attachments/assets/b6e46723-d0f8-42e8-8beb-66acfbb30725" />
